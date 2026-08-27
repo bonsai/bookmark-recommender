@@ -1,0 +1,27 @@
+{
+  "name": "bookmark-recommender",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "bookmark-parser": "./src/index.ts"
+  },
+  "scripts": {
+    "parse": "tsx src/index.ts",
+    "recommend": "tsx src/recommend.ts",
+    "discovery": "tsx src/discovery.ts",
+    "build-ontology": "tsx src/discovery.ts --build",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {},
+  "optionalDependencies": {
+    "@ai-sdk/openai": "^4.0.50",
+    "@mastra/core": "^1.63.0",
+    "ai": "^7.0.83",
+    "zod": "^4.4.3"
+  }
+}
